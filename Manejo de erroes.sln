@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Manejo de erroes", "Manejo de erroes\Manejo de erroes.csproj", "{522FA060-FF25-4E39-9053-FAEF98EA1FDF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{522FA060-FF25-4E39-9053-FAEF98EA1FDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{522FA060-FF25-4E39-9053-FAEF98EA1FDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{522FA060-FF25-4E39-9053-FAEF98EA1FDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{522FA060-FF25-4E39-9053-FAEF98EA1FDF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5205CCCA-FDBB-4BCE-9868-C2CC82CA78F3}
+	EndGlobalSection
+EndGlobal
